@@ -6,3 +6,4 @@
 assets-cf-prod.compass.education
 #www.googletagmanager.com
 files.catbox.moe
+discord.com
