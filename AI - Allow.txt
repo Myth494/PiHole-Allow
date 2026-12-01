@@ -1,1 +1,4 @@
-https://claude.ai
+This is a list to get selected AI working
+
+
+claude.ai
