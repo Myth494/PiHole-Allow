@@ -1,0 +1,111 @@
+! Title: Social - Allow
+! Description: Minimal functional hostnames per platform, ads/telemetry hosts left out. Pair with Social-Block.txt. Subscribe as an ALLOW-type list in the allowed group only (not Default).
+! Format: plain line = that exact host only. @@||domain^ = that domain and all its subdomains.
+! Never add a bare apex like @@||facebook.com^ - it would unblock every tracker under it.
+
+! --- Facebook / Messenger ---
+www.facebook.com
+web.facebook.com
+l.facebook.com
+fb.me
+api.facebook.com
+b-api.facebook.com
+graph.facebook.com
+b-graph.facebook.com
+connect.facebook.com
+upload.facebook.com
+rupload.facebook.com
+bigzipfiles.facebook.com
+edge-chat.facebook.com
+edge-chat.messenger.com
+l.messenger.com
+edge-mqtt.facebook.com
+mqtt.c10r.facebook.com
+star.c10r.facebook.com
+star-mini.c10r.facebook.com
+cdn.fbsbx.com
+@@||xx.fbcdn.net^
+@@||fna.fbcdn.net^
+
+! --- Instagram (graph.instagram.com deliberately left out) ---
+www.instagram.com
+i.instagram.com
+@@||cdninstagram.com^
+
+! --- WhatsApp ---
+! WhatsApp media also needs a regex allow entry on the Domains page (see notes):
+! ^whatsapp-cdn-shv-[0-9]{2}-[a-z]{3}[0-9]\.fbcdn\.net$
+@@||whatsapp.com^
+@@||whatsapp.net^
+@@||wa.me^
+
+! --- X / Twitter ---
+twitter.com
+www.twitter.com
+mobile.twitter.com
+api.twitter.com
+upload.twitter.com
+x.com
+www.x.com
+api.x.com
+upload.x.com
+t.co
+@@||twimg.com^
+
+! --- Reddit ---
+reddit.com
+www.reddit.com
+old.reddit.com
+oauth.reddit.com
+gateway.reddit.com
+gql.reddit.com
+www.redditstatic.com
+www.redditmedia.com
+styles.redditmedia.com
+@@||thumbs.redditmedia.com^
+@@||redd.it^
+
+! --- Discord ---
+@@||discord.com^
+@@||discord.gg^
+@@||discordapp.com^
+@@||discordapp.net^
+@@||discord.media^
+@@||discordcdn.com^
+
+! --- Telegram ---
+@@||telegram.org^
+@@||telegram.me^
+@@||t.me^
+@@||telegra.ph^
+@@||telegram-cdn.org^
+@@||cdn-telegram.org^
+
+! --- Twitch ---
+twitch.tv
+www.twitch.tv
+gql.twitch.tv
+player.twitch.tv
+passport.twitch.tv
+id.twitch.tv
+clips.twitch.tv
+pubsub-edge.twitch.tv
+@@||chat.twitch.tv^
+@@||ttvnw.net^
+@@||jtvnw.net^
+@@||twitchcdn.net^
+
+! --- TikTok (browser use; the app also needs tiktokv.com API hosts - add from Query log) ---
+www.tiktok.com
+m.tiktok.com
+@@||tiktokcdn.com^
+@@||tiktokcdn-us.com^
+@@||ibytedtos.com^
+@@||ibyteimg.com^
+@@||muscdn.com^
+
+! --- Snapchat (web use; the app needs extra api hosts - add from Query log) ---
+www.snapchat.com
+web.snapchat.com
+app.snapchat.com
+@@||sc-cdn.net^

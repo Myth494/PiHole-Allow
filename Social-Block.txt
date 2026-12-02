@@ -1,0 +1,88 @@
+! Title: Social - Block
+! Description: ABP-style wildcard blocks (domain + all subdomains) for major social platforms. Pair with Social-Allow.txt. Subscribe as a BLOCK-type list in the Default group.
+! Format: ||domain^
+
+! --- Facebook / Messenger ---
+||facebook.com^
+||facebook.net^
+||fbcdn.net^
+||fbsbx.com^
+||fb.com^
+||fb.me^
+||messenger.com^
+
+! --- Instagram ---
+||instagram.com^
+||cdninstagram.com^
+||instagr.am^
+||ig.me^
+
+! --- WhatsApp ---
+||whatsapp.com^
+||whatsapp.net^
+||wa.me^
+
+! --- X / Twitter ---
+||twitter.com^
+||x.com^
+||twimg.com^
+||t.co^
+||ads-twitter.com^
+||twttr.com^
+
+! --- TikTok / ByteDance ---
+||tiktok.com^
+||tiktokv.com^
+||tiktokcdn.com^
+||tiktokcdn-us.com^
+||tiktokcdn-eu.com^
+||tik-tokapi.com^
+||byteoversea.com^
+||ibytedtos.com^
+||ibyteimg.com^
+||muscdn.com^
+||musical.ly^
+||bytedance.com^
+||snssdk.com^
+
+! --- Snapchat ---
+||snapchat.com^
+||snap.com^
+||sc-cdn.net^
+||sc-gw.com^
+||snapkit.com^
+||feelinsonice.com^
+
+! --- Reddit ---
+||reddit.com^
+||redd.it^
+||redditmedia.com^
+||redditstatic.com^
+
+! --- Discord ---
+||discord.com^
+||discord.gg^
+||discordapp.com^
+||discordapp.net^
+||discord.media^
+||discordcdn.com^
+||discord.gift^
+||discord.new^
+||discordstatus.com^
+
+! --- Telegram ---
+||telegram.org^
+||telegram.me^
+||t.me^
+||telegra.ph^
+||telesco.pe^
+||tdesktop.com^
+||telegram-cdn.org^
+||cdn-telegram.org^
+
+! --- Twitch ---
+||twitch.tv^
+||twitchcdn.net^
+||twitchsvc.net^
+||jtvnw.net^
+||ttvnw.net^
