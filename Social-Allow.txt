@@ -28,29 +28,29 @@ cdn.fbsbx.com
 @@||fna.fbcdn.net^
 
 ! --- Instagram (graph.instagram.com deliberately left out) ---
-www.instagram.com
-i.instagram.com
-@@||cdninstagram.com^
+#www.instagram.com
+#i.instagram.com
+#@@||cdninstagram.com^
 
 ! --- WhatsApp ---
-! WhatsApp media also needs a regex allow entry on the Domains page (see notes):
-! ^whatsapp-cdn-shv-[0-9]{2}-[a-z]{3}[0-9]\.fbcdn\.net$
-@@||whatsapp.com^
-@@||whatsapp.net^
-@@||wa.me^
+#! WhatsApp media also needs a regex allow entry on the Domains page (see notes):
+#! ^whatsapp-cdn-shv-[0-9]{2}-[a-z]{3}[0-9]\.fbcdn\.net$
+#@@||whatsapp.com^
+#@@||whatsapp.net^
+#@@||wa.me^
 
 ! --- X / Twitter ---
-twitter.com
-www.twitter.com
-mobile.twitter.com
-api.twitter.com
-upload.twitter.com
-x.com
-www.x.com
-api.x.com
-upload.x.com
-t.co
-@@||twimg.com^
+#twitter.com
+#www.twitter.com
+#mobile.twitter.com
+#api.twitter.com
+#upload.twitter.com
+#x.com
+#www.x.com
+#api.x.com
+#upload.x.com
+#t.co
+#@@||twimg.com^
 
 ! --- Reddit ---
 reddit.com
@@ -74,12 +74,12 @@ styles.redditmedia.com
 @@||discordcdn.com^
 
 ! --- Telegram ---
-@@||telegram.org^
-@@||telegram.me^
-@@||t.me^
-@@||telegra.ph^
-@@||telegram-cdn.org^
-@@||cdn-telegram.org^
+#@@||telegram.org^
+#@@||telegram.me^
+#@@||t.me^
+#@@||telegra.ph^
+#@@||telegram-cdn.org^
+#@@||cdn-telegram.org^
 
 ! --- Twitch ---
 twitch.tv
@@ -96,13 +96,13 @@ pubsub-edge.twitch.tv
 @@||twitchcdn.net^
 
 ! --- TikTok (browser use; the app also needs tiktokv.com API hosts - add from Query log) ---
-www.tiktok.com
-m.tiktok.com
-@@||tiktokcdn.com^
-@@||tiktokcdn-us.com^
-@@||ibytedtos.com^
-@@||ibyteimg.com^
-@@||muscdn.com^
+#www.tiktok.com
+#m.tiktok.com
+#@@||tiktokcdn.com^
+#@@||tiktokcdn-us.com^
+#@@||ibytedtos.com^
+#@@||ibyteimg.com^
+#@@||muscdn.com^
 
 ! --- Snapchat (web use; the app needs extra api hosts - add from Query log) ---
 www.snapchat.com
