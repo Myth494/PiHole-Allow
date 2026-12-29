@@ -1,0 +1,15 @@
+! Title: Network - Allow
+! Description: Always allowed on the entire network, all VLANs, including untrusted devices. Subscribe as an ALLOW-type list in every group.
+
+
+
+assets-cf-prod.compass.education
+#www.googletagmanager.com
+files.catbox.moe
+cdn.compass.education
+sentry.io
+lms.roblox.com
+ecsv2.roblox.com
+metrics.roblox.com
+tracing.roblox.com
+ephemeralcounters.api.roblox.com
