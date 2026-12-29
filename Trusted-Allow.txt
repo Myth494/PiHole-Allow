@@ -1,0 +1,12 @@
+! Title: Trusted - Allow
+! Description: Exceptions for the Trusted network only. Subscribe as an ALLOW-type list in the Trusted group only (not Default).
+! Format: plain line = that exact host only. @@||domain^ = that domain and all its subdomains.
+
+! --- Discord ---
+discord.com
+
+! --- TikTok (blocked by Hagezi Pro) ---
+@@||ibytedtos.com^
+
+! --- Instagram (telemetry host, uncomment if Instagram misbehaves) ---
+#graph.instagram.com
