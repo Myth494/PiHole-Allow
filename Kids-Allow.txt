@@ -1,0 +1,36 @@
+! Title: Kids - Allow
+! Description: Messenger, Messenger Kids and Snapchat only. Subscribe as an ALLOW-type list in the Kids group only (not Default).
+! Format: plain line = that exact host only. @@||domain^ = that domain and all its subdomains.
+
+! --- Messenger / Messenger Kids ---
+@@||messenger.com^
+@@||messengerkids.com^
+graph.facebook.com
+b-graph.facebook.com
+api.facebook.com
+b-api.facebook.com
+gateway.facebook.com
+ep2.facebook.com
+ep7.facebook.com
+edge-mqtt.facebook.com
+edge-chat.facebook.com
+edge-stun.facebook.com
+rupload.facebook.com
+@@||c10r.facebook.com^
+cdn.fbsbx.com
+attachment.fbsbx.com
+@@||xx.fbcdn.net^
+@@||fna.fbcdn.net^
+
+! --- Facebook website, left blocked (uncomment if Messenger login fails) ---
+#www.facebook.com
+#web.facebook.com
+
+! --- Snapchat ---
+www.snapchat.com
+web.snapchat.com
+app.snapchat.com
+accounts.snapchat.com
+@@||api.snapchat.com^
+@@||sc-cdn.net^
+@@||sc-gw.com^
