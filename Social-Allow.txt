@@ -1,4 +1,5 @@
 ! Title: Social - Allow
+! NOT USED: Pi-hole no longer subscribes to this list (30 Dec 2026). Replaced by Kids-Allow.txt. Kept for reference only.
 ! Description: Minimal functional hostnames per platform, ads/telemetry hosts left out. Pair with Social-Block.txt. Subscribe as an ALLOW-type list in the allowed group only (not Default).
 ! Format: plain line = that exact host only. @@||domain^ = that domain and all its subdomains.
 ! Never add a bare apex like @@||facebook.com^ - it would unblock every tracker under it.
