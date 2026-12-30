@@ -6,14 +6,11 @@
 @@||messenger.com^
 @@||messengerkids.com^
 graph.facebook.com
-b-graph.facebook.com
 api.facebook.com
-b-api.facebook.com
 gateway.facebook.com
 ep2.facebook.com
 ep7.facebook.com
 edge-mqtt.facebook.com
-edge-chat.facebook.com
 edge-stun.facebook.com
 rupload.facebook.com
 @@||c10r.facebook.com^
@@ -27,10 +24,8 @@ attachment.fbsbx.com
 #web.facebook.com
 
 ! --- Snapchat ---
-www.snapchat.com
-web.snapchat.com
 app.snapchat.com
-accounts.snapchat.com
+aws.duplex.snapchat.com
 @@||api.snapchat.com^
 @@||sc-cdn.net^
 @@||sc-gw.com^
